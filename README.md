@@ -1,5 +1,22 @@
 # feign-vertx
 
+> **Moved:** feign-vertx now lives in the main Feign repository as the
+> [`vertx` module](https://github.com/OpenFeign/feign/tree/master/vertx).
+> This repository is archived and no longer maintained.
+
+```xml
+<dependency>
+  <groupId>io.github.openfeign</groupId>
+  <artifactId>feign-vertx</artifactId>
+  <version>13.19</version>
+</dependency>
+```
+
+Releases now follow the Feign version. See the
+[module README](https://github.com/OpenFeign/feign/tree/master/vertx) for usage and the supported Vert.x versions.
+
+## Legacy
+
 [![CI](https://github.com/OpenFeign/feign-vertx/actions/workflows/ci.yml/badge.svg?branch=master)](https://github.com/OpenFeign/feign-vertx/actions/workflows/ci.yml)
 [![Coverage Status](https://coveralls.io/repos/github/hosuaby/vertx-feign/badge.svg?branch=master)](https://coveralls.io/github/hosuaby/vertx-feign?branch=master)
 [![Maven Central](https://maven-badges.herokuapp.com/maven-central/io.github.openfeign/feign-vertx/badge.svg)](https://maven-badges.herokuapp.com/maven-central/io.github.openfeign/feign-vertx)
